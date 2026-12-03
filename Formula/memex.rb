@@ -3,28 +3,28 @@
 class Memex < Formula
   desc "Command-line interface for MeshWeaver / Memex"
   homepage "https://github.com/Systemorph/MeshWeaver"
-  version "3.1.1"
+  version "3.2.0"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/Systemorph/homebrew-memex/releases/download/memex-v3.1.1/memex-3.1.1-osx-arm64.tar.gz"
-      sha256 "643cc3d810677b59ebdf46baa6b16496a326fd6c4707130d040b4fc7fd9f5d1f"
+      url "https://github.com/Systemorph/homebrew-memex/releases/download/memex-v3.2.0/memex-3.2.0-osx-arm64.tar.gz"
+      sha256 "b1139278837856a85492bc9d75df15e7e97fd5e9b30240cb38d4e1c28fb729cf"
     end
     on_intel do
-      url "https://github.com/Systemorph/homebrew-memex/releases/download/memex-v3.1.1/memex-3.1.1-osx-x64.tar.gz"
-      sha256 "b008db486d197df51b4c2ac09ee880b70b3b3385f404daa61edbfc14c3324ecd"
+      url "https://github.com/Systemorph/homebrew-memex/releases/download/memex-v3.2.0/memex-3.2.0-osx-x64.tar.gz"
+      sha256 "fa4da912ec02d347a4ad5d3ab0b37ac1fc12ff068a06daf402d4bf533e6dd893"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/Systemorph/homebrew-memex/releases/download/memex-v3.1.1/memex-3.1.1-linux-arm64.tar.gz"
-      sha256 "ff85990058124b857f216a3b9aa59e5b91729e9f2ff1b5eaaaf6fa8d57b3abcf"
+      url "https://github.com/Systemorph/homebrew-memex/releases/download/memex-v3.2.0/memex-3.2.0-linux-arm64.tar.gz"
+      sha256 "db789337027909eae68cae09041af1e25dd9a221f8a6dab718d605b246641ef6"
     end
     on_intel do
-      url "https://github.com/Systemorph/homebrew-memex/releases/download/memex-v3.1.1/memex-3.1.1-linux-x64.tar.gz"
-      sha256 "ba6f931648a6b6afe97f7831c1a328d57184df2ca031d221d2e15da47ca9d047"
+      url "https://github.com/Systemorph/homebrew-memex/releases/download/memex-v3.2.0/memex-3.2.0-linux-x64.tar.gz"
+      sha256 "10638d511ee3ad1ef9e6d6ad30fc1e8a055c47d5968c9d89dc9e87201d73a663"
     end
   end
 
