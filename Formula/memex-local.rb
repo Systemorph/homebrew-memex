@@ -30,8 +30,8 @@
 class MemexLocal < Formula
   desc "Local prod-like memex portal on Colima k3s (Helm + ingress + Ollama)"
   homepage "https://github.com/Systemorph/MeshWeaver/blob/main/src/MeshWeaver.Documentation/Data/Architecture/LocalColimaMac.md"
-  url "https://github.com/Systemorph/homebrew-memex/releases/download/v0.3.941/memex-local-0.3.941.tar.gz"
-  sha256 "e76fa70c5b8150671aac2fa0c93a2579ca41a8e8ebec4de9fcdf33af1d9e3597"
+  url "https://github.com/Systemorph/homebrew-memex/releases/download/v0.3.968/memex-local-0.3.968.tar.gz"
+  sha256 "e19ad5b7f118a9fe87495a6c221af77adb7fd91925242748c21984ab4e0cb194"
   license "Apache-2.0"
 
   # The published tap's render inserts `url`/`sha256` here; the template stays HEAD-capable so a
