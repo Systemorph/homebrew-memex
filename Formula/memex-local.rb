@@ -30,8 +30,8 @@
 class MemexLocal < Formula
   desc "Local prod-like memex portal on Colima k3s (Helm + ingress + Ollama)"
   homepage "https://github.com/Systemorph/MeshWeaver/blob/main/src/MeshWeaver.Documentation/Data/Architecture/LocalColimaMac.md"
-  url "https://github.com/Systemorph/homebrew-memex/releases/download/v0.3.1107/memex-local-0.3.1107.tar.gz"
-  sha256 "a2fae015e69cfe7ab705489996c972ef868c5e7b3d26069f9fde30cd90e3667a"
+  url "https://github.com/Systemorph/homebrew-memex/releases/download/v0.3.1127/memex-local-0.3.1127.tar.gz"
+  sha256 "24ccb9ca2eb336450187feedf2fbc1ccccc4bc4820081ef3dd018571d98c7660"
   license "Apache-2.0"
 
   # The published tap's render inserts `url`/`sha256` here; the template stays HEAD-capable so a
@@ -56,6 +56,7 @@ class MemexLocal < Formula
   depends_on :macos            # mkcert system-keychain + launchd are macOS-only
   depends_on "mkcert"          # locally-trusted TLS
   depends_on "ollama"          # host-native local LLM (Metal GPU)
+  depends_on "openssl@3"       # ML-KEM for `fleet join` (macOS's LibreSSL has none)
   depends_on "socket_vmnet"    # Colima vmnet (host-gateway reachability)
 
   def install
